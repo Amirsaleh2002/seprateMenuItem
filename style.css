@@ -1,0 +1,38 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  background: #827e7e;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.items {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 0; /* فاصله ندارن → گردی دیده نمیشه */
+}
+
+.subitem {
+  background: black;
+  color: white;
+  padding: 8px 20px;
+  cursor: pointer;
+  font-size: 20px;
+  border-radius: 8px; /* همیشه گرد هستن */
+  transition: all 0.3s ease;
+  margin-right: -12px;
+  font-weight: 900;
+}
+
+/* وقتی فعال شد فاصله می‌گیرد → گردی مشخص می‌شود */
+.subitem.active {
+  margin-left: 28px;
+  margin-right: 16px;
+  background: blue;
+}
